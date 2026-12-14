@@ -193,3 +193,5 @@ Other switches: `LLM_ENABLED=off`, `CITYMEMORY_EMBEDDER=tfidf` (skip the embeddi
 - Backend: Render or Railway, start command `uvicorn main:app --host 0.0.0.0 --port $PORT` (root: `backend`).
 - Frontend: Vercel (root: `frontend`), set `VITE_API_URL` to the backend URL.
 - Or build the frontend and deploy only the backend, which serves both.
+#   F i x O n c e  
+ 
